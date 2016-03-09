@@ -18,4 +18,11 @@ bower_components
 tmp
 ```
 
+If your git remote already has a `gh-pages` branch, but it is missing locally, you can do:
+
+```
+$ git checkout --track -b gh-pages origin/gh-pages
+```
+
+
 For more info about creating a gh-pages branch, you can see the GitHub documenation here <https://help.github.com/articles/creating-project-pages-manually/>
